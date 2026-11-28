@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #7bcf97;
+    padding: 20px;
+}
+
+main {
+    background-color: rgb(148, 187, 98);
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #2e522d;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#vistaPrevia {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #fff0dc;
+    border-radius: 5px;
+    color: #75400e;
+}
