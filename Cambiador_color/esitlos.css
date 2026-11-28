@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #bdb9b9;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    background-color: rgb(230, 215, 177);
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #4b2b83;
+}
+
+select {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+#tarjeta {
+    margin-top: 20px;
+    padding: 40px;
+    background-color: #eeeeee;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
