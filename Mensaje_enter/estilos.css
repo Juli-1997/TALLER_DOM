@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fceef4;
+    padding: 20px;
+}
+
+main {
+    background-color: white;
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h1 {
+    color: #bd477a;
+}
+
+input {
+    padding: 10px;
+    width: 85%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#resultado {
+    margin-top: 20px;
+    color: #8e315b;
+    font-weight: bold;
+}
