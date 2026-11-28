@@ -1,0 +1,60 @@
+/* Estilos generales de lo visual */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+}
+
+main {
+    background-color: rgb(170, 161, 196);
+    width: 80%;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* _Títulos_ */
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+input, select {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Botones */
+button {
+    padding: 10px 15px;
+    background-color: #8daddd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Cuando pasamos el mouse por el botón */
+button:hover {
+    background-color: #2459a6;
+}
+
+/* Párrafos */
+p {
+    color: #444;
+}
+
+/* Listas */
+li {
+    margin: 8px;
+}
+
+/* Imágenes */
+img {
+    margin: 5px;
+    border-radius: 5px;
+}
