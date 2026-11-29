@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf0f7;
+    padding: 20px;
+}
+
+main {
+    background-color: white;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #345678;
+}
+
+input {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#tarjeta {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #e5edf7;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#tarjeta img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #345678;
+    display: block;
+    margin: 15px auto;
+}
