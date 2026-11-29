@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #a598bb;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    background-color: white;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #7548a8;
+}
+
+#principal {
+    width: 80%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.miniatura {
+    width: 90px;
+    height: 70px;
+    object-fit: cover;
+    margin: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.miniatura:hover {
+    opacity: 0.7;
+}
